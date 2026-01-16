@@ -1,0 +1,17 @@
+server:
+  port: 8014
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+      enabled: true
+
+spring:
+  application:
+    name: SAA-14LocalMcpServer
+  ai:
+    mcp:
+      server:
+        type: async
+        name: customer-define-mcp-server
+        version: 1.0.0

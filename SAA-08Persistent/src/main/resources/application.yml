@@ -8,7 +8,7 @@ server:
 
 spring:
   application:
-    name: SAA-07StructuredOutput
+    name: SAA-08Persist
   ai:
     dashscope:
       api-key: ${AI_DASHSCOPE_API_KEY}
